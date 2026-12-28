@@ -1,5 +1,7 @@
 # 🐤 Canary Ledger
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://canary-rebuild-sri.streamlit.app/)
+
 **Live app:** https://canary-rebuild-sri.streamlit.app/
 
 Canary Ledger is an early-warning bankruptcy predictor. It looks at a company's financial ratios and estimates how likely it is to go bankrupt within the next year, then explains **why**.
