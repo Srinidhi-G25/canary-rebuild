@@ -12,6 +12,8 @@ It's built for anyone who needs to judge a company's financial health before it'
 
 I rebuilt this project from an earlier version, from scratch, to understand every step. I personally believe that if you want to explain why a project matters to others, you have to know every part of it yourself.
 
+My first version is still public for comparison: [canary-ledger](https://github.com/Srinidhi-G25/canary-ledger) (archived).
+
 ## Results
 
 Tested once on a held-out set of 1,182 companies (82 of which went bankrupt):
